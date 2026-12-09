@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说写作技巧"
+  short_description: "中文小说创作与改稿，细化人物情绪、自然对白、动作连续性和全书逻辑复核"
+  default_prompt: "请用 $novel-writing-craft 处理我的小说原稿，依照现有设定写出人物情绪，并检查对白、句子和动作逻辑。"
